@@ -1,0 +1,6 @@
+
+case                    row F1         exact medication F1       dose F1  frequency F1 start_date F1 prescriber F1      pages F1
+case1_typed              1.000         1.000         1.000         1.000         1.000         1.000         1.000         1.000
+case2_scanned            0.857         0.667         0.857         0.857         0.857         0.857         0.857         0.571
+case3_mixed              1.000         1.000         1.000         1.000         1.000         1.000         1.000         1.000
+TOTAL                    0.944         0.882         0.944         0.944         0.944         0.944         0.944         0.833

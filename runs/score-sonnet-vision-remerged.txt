@@ -1,0 +1,6 @@
+
+case                    row F1         exact medication F1       dose F1  frequency F1 start_date F1 prescriber F1      pages F1
+case1_typed              1.000         1.000         1.000         1.000         1.000         1.000         1.000         1.000
+case2_scanned            1.000         1.000         1.000         1.000         1.000         1.000         1.000         1.000
+case3_mixed              1.000         1.000         1.000         1.000         1.000         1.000         1.000         1.000
+TOTAL                    1.000         1.000         1.000         1.000         1.000         1.000         1.000         1.000

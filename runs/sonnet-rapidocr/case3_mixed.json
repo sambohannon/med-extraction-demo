@@ -1,0 +1,179 @@
+{
+  "case_id": "case3_mixed",
+  "mock": false,
+  "model": "claude-sonnet-5-5",
+  "ocr": "rapidocr",
+  "medications": [
+    {
+      "medication": "hydrochlorothiazide",
+      "dose": "25 mg",
+      "frequency": "once daily",
+      "start_date": "2016-08-18",
+      "prescriber": "Hilary Schaefer",
+      "status": "discontinued",
+      "pages": [
+        3,
+        5
+      ],
+      "evidence": [
+        {
+          "page": 3,
+          "quote": "Dr. Schaefer started hydrochlorothiazide 25 mg once daily."
+        },
+        {
+          "page": 5,
+          "quote": "2016-08-18 | Microzide25mg | 30 | 1tabqd | HilarySchaefer"
+        }
+      ]
+    },
+    {
+      "medication": "hydrochlorothiazide",
+      "dose": "5 mg",
+      "frequency": "once daily",
+      "start_date": "2016-08-18",
+      "prescriber": "Hilary Schaefer",
+      "status": "discontinued",
+      "pages": [
+        2
+      ],
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "hydrochlorothiazidee5mg | pb | 2016-08-18 | HilarySchaefer | discontinued"
+        }
+      ]
+    },
+    {
+      "medication": "lisinopril",
+      "dose": "10 mg",
+      "frequency": "once daily",
+      "start_date": "2016-08-18",
+      "prescriber": "Hilary Schaefer",
+      "status": "active",
+      "pages": [
+        2,
+        3,
+        6
+      ],
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "lisinopril | 10mg | pb | 2016-08-18"
+        },
+        {
+          "page": 3,
+          "quote": "Dr. Schaefer started lisinopril 10 mg once daily."
+        },
+        {
+          "page": 6,
+          "quote": "lisinopril 10 mg once daily"
+        }
+      ]
+    },
+    {
+      "medication": "hydrochlorothiazide",
+      "dose": "50 mg",
+      "frequency": "once daily",
+      "start_date": "2017-02-16",
+      "prescriber": "Hilary Schaefer",
+      "status": "active",
+      "pages": [
+        2,
+        3,
+        5,
+        6
+      ],
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "hydrochlorothiazide50mg | pb | 2017-0 | -02-16 | Hilary Schaefer | active"
+        },
+        {
+          "page": 3,
+          "quote": "increased hydrochlorothiazide from 25 mg to 50 mg, once daily"
+        },
+        {
+          "page": 5,
+          "quote": "Microzide50mg | 30 | 1 tabqd | HilarySchaefer"
+        },
+        {
+          "page": 6,
+          "quote": "hydrochlorothiazide 50 mg once daily"
+        }
+      ]
+    },
+    {
+      "medication": "naproxen",
+      "dose": "220 mg",
+      "frequency": "twice daily as needed",
+      "start_date": "2018-07-31",
+      "prescriber": "Stephen Stamm",
+      "status": "discontinued",
+      "pages": [
+        2,
+        4
+      ],
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "naproxen | 220mg | BIDPRN | 2018-07-31 | StephenStamm | discontinued"
+        },
+        {
+          "page": 4,
+          "quote": "naproxen 220 mg was discontinued by Dr. Stamm"
+        }
+      ]
+    },
+    {
+      "medication": "naproxen sodium",
+      "dose": "220 mg",
+      "frequency": "twice daily as needed",
+      "start_date": "2018-07-31",
+      "prescriber": "Stephen Stamm",
+      "status": "active",
+      "pages": [
+        5
+      ],
+      "evidence": [
+        {
+          "page": 5,
+          "quote": "2018-07-31 | Aleve220mg | 30 | 1tabBIDPRN | Stephen Stamm"
+        }
+      ]
+    },
+    {
+      "medication": "sertraline",
+      "dose": "100 mg",
+      "frequency": "once daily",
+      "start_date": "2024-11-28",
+      "prescriber": "Hilary Schaefer",
+      "status": "active",
+      "pages": [
+        2,
+        4,
+        6
+      ],
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "sertraline | 100mg | pb | 2024-11-28 | Hilary Schaefer | active"
+        },
+        {
+          "page": 4,
+          "quote": "Dr. Schaefer started sertraline 100 mg once daily"
+        },
+        {
+          "page": 6,
+          "quote": "sertraline 100 mg once daily"
+        }
+      ]
+    }
+  ],
+  "usage": {
+    "calls": 6,
+    "input_tokens": 21671,
+    "output_tokens": 2680,
+    "reported_usd": 0.0449136
+  },
+  "usd": 0.0449136
+}

@@ -1,0 +1,7 @@
+medication,dose,frequency,start_date,prescriber,status,pages
+hydrochlorothiazide,25 mg,once daily,2016-08-18,Hilary Schaefer,discontinued,2 3 5
+lisinopril,10 mg,once daily,2016-08-18,Hilary Schaefer,active,2 3 6
+hydrochlorothiazide,50 mg,once daily,2017-02-16,Hilary Schaefer,active,2 3 5 6
+naproxen,220 mg,twice daily as needed,2018-07-31,Stephen Stamm,discontinued,2 4
+naproxen sodium,220 mg,twice daily as needed,2018-07-31,Stephen Stamm,active,5
+sertraline,100 mg,once daily,2024-11-28,Hilary Schaefer,active,2 4 6

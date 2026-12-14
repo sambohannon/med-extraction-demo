@@ -1,0 +1,7 @@
+medication,dose,frequency,start_date,prescriber,status,pages
+amlodipine,2.5 mg,once daily,2016-11-01,Eddie Keeling,discontinued,2 3 4 5
+simvastatin,10 mg,at bedtime,2016-11-02,Lorette Hauck,discontinued,2 3 4
+clopidogrel,75 mg,once daily,2023-05-09,Brian Cummerata,active,2 3 5 6
+metoprolol succinate er,100 mg,once daily,2023-05-09,Brian Cummerata,active,2 4 6
+nitroglycerin,0.4 mg,as needed,2023-05-09,Brian Cummerata,active,2 4 5 6
+simvastatin,20 mg,at bedtime,2023-05-09,Brian Cummerata,active,2 4 5 6

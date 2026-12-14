@@ -1,0 +1,32 @@
+{
+  "case1_typed": {
+    "mock": false,
+    "model": "claude-haiku-5-5",
+    "ocr": "vision",
+    "usd": 0.003721,
+    "calls": 6,
+    "input_tokens": 20739,
+    "output_tokens": 4195,
+    "reported_usd": 0.0037213000000000007
+  },
+  "case2_scanned": {
+    "mock": false,
+    "model": "claude-haiku-5-5",
+    "ocr": "vision",
+    "usd": 0.009232,
+    "calls": 6,
+    "input_tokens": 58355,
+    "output_tokens": 4678,
+    "reported_usd": 0.00923225
+  },
+  "case3_mixed": {
+    "mock": false,
+    "model": "claude-haiku-5-5",
+    "ocr": "vision",
+    "usd": 0.005181,
+    "calls": 6,
+    "input_tokens": 33790,
+    "output_tokens": 3933,
+    "reported_usd": 0.0051806000000000005
+  }
+}

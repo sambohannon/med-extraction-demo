@@ -1,0 +1,197 @@
+{
+  "case_id": "case2_scanned",
+  "mock": false,
+  "model": "claude-sonnet-5-5",
+  "ocr": "vision",
+  "medications": [
+    {
+      "medication": "metformin er",
+      "dose": "500 mg",
+      "frequency": "once daily",
+      "start_date": "2016-04-04",
+      "prescriber": "Georgianne Howe",
+      "status": "discontinued",
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "Glucophage XR 500 mg qd 2016-04-04 Georgianne Howe discontinued"
+        },
+        {
+          "page": 3,
+          "quote": "Dr. Howe started Glucophage XR 500 mg qd."
+        },
+        {
+          "page": 4,
+          "quote": "increased Glucophage XR from 500 mg to 1000 mg, qd."
+        },
+        {
+          "page": 5,
+          "quote": "Glucophage XR 500 mg 30 1 tab qd"
+        }
+      ]
+    },
+    {
+      "medication": "clopidogrel",
+      "dose": "75 mg",
+      "frequency": "once daily",
+      "start_date": "2016-04-11",
+      "prescriber": "Georgianne Howe",
+      "status": "active",
+      "pages": [
+        2,
+        3,
+        6
+      ],
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "Plavix 75 mg qd 2016-04-11"
+        },
+        {
+          "page": 3,
+          "quote": "Dr. Howe started Plavix 75 mg qd."
+        },
+        {
+          "page": 6,
+          "quote": "Plavix 75 mg qd"
+        }
+      ]
+    },
+    {
+      "medication": "metoprolol succinate er",
+      "dose": "100 mg",
+      "frequency": "once daily",
+      "start_date": "2016-04-11",
+      "prescriber": "Georgianne Howe",
+      "status": "active",
+      "pages": [
+        2,
+        4,
+        5,
+        6
+      ],
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "Toprol XL 100 mg qd 2016-04-11"
+        },
+        {
+          "page": 4,
+          "quote": "Dr. Howe started Toprol XL 100 mg qd."
+        },
+        {
+          "page": 5,
+          "quote": "Toprol XL 100 mg 30 1 tab qd"
+        },
+        {
+          "page": 6,
+          "quote": "Toprol XL 100 mg qd"
+        }
+      ]
+    },
+    {
+      "medication": "nitroglycerin",
+      "dose": "0.4 mg",
+      "frequency": "as needed",
+      "start_date": "2016-04-11",
+      "prescriber": "Georgianne Howe",
+      "status": "active",
+      "pages": [
+        2,
+        4,
+        6
+      ],
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "Nitrolingual 0.4 mg PRN 2016-04-11"
+        },
+        {
+          "page": 4,
+          "quote": "Dr. Howe started Nitrolingual 0.4 mg PRN."
+        },
+        {
+          "page": 6,
+          "quote": "Nitrolingual 0.4 mg PRN"
+        }
+      ]
+    },
+    {
+      "medication": "simvastatin",
+      "dose": "20 mg",
+      "frequency": "at bedtime",
+      "start_date": "2016-04-11",
+      "prescriber": "Georgianne Howe",
+      "status": "active",
+      "pages": [
+        2,
+        3,
+        5,
+        6
+      ],
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "Zocor 20 mg qhs 2016-04-11"
+        },
+        {
+          "page": 3,
+          "quote": "Dr. Howe started Zocor 20 mg qhs."
+        },
+        {
+          "page": 5,
+          "quote": "Zocor 20 mg 30 1 tab qhs"
+        },
+        {
+          "page": 6,
+          "quote": "Zocor 20 mg qhs"
+        }
+      ]
+    },
+    {
+      "medication": "metformin er",
+      "dose": "1000 mg",
+      "frequency": "once daily",
+      "start_date": "2016-10-03",
+      "prescriber": "Georgianne Howe",
+      "status": "active",
+      "pages": [
+        2,
+        4,
+        5,
+        6
+      ],
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "Glucophage XR 1000 mg qd 2016-10-03"
+        },
+        {
+          "page": 4,
+          "quote": "increased Glucophage XR from 500 mg to 1000 mg, qd."
+        },
+        {
+          "page": 5,
+          "quote": "Glucophage XR 1000 mg 30 1 tab qd"
+        },
+        {
+          "page": 6,
+          "quote": "Glucophage XR 1000 mg qd"
+        }
+      ]
+    }
+  ],
+  "usage": {
+    "calls": 6,
+    "input_tokens": 57963,
+    "output_tokens": 3022,
+    "reported_usd": 0.1503691
+  },
+  "usd": 0.1503691
+}

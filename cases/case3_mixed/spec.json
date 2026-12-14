@@ -1,0 +1,72 @@
+{
+  "case_id": "case3_mixed",
+  "kind": "mixed",
+  "synthea_patient_id": "9661a432-4630-2cd9-142c-386845fae837",
+  "patient": {
+    "name": "Paul Tremblay",
+    "dob": "1978-04-27",
+    "sex": "M"
+  },
+  "medications": [
+    {
+      "generic": "hydrochlorothiazide",
+      "dose": "25 mg",
+      "brand": "Microzide",
+      "frequency": "once daily",
+      "start_date": "2016-08-18",
+      "stop_date": "2017-02-15",
+      "status": "discontinued",
+      "prescriber": "Hilary Schaefer",
+      "rxnorm": "310798",
+      "source": "synthea"
+    },
+    {
+      "generic": "lisinopril",
+      "dose": "10 mg",
+      "brand": "Zestril",
+      "frequency": "once daily",
+      "start_date": "2016-08-18",
+      "stop_date": null,
+      "status": "active",
+      "prescriber": "Hilary Schaefer",
+      "rxnorm": "314076",
+      "source": "synthea"
+    },
+    {
+      "generic": "hydrochlorothiazide",
+      "dose": "50 mg",
+      "brand": "Microzide",
+      "frequency": "once daily",
+      "start_date": "2017-02-16",
+      "stop_date": null,
+      "status": "active",
+      "prescriber": "Hilary Schaefer",
+      "rxnorm": "310798",
+      "source": "injected-dose-change"
+    },
+    {
+      "generic": "naproxen",
+      "dose": "220 mg",
+      "brand": "Aleve",
+      "frequency": "twice daily as needed",
+      "start_date": "2018-07-31",
+      "stop_date": "2018-08-27",
+      "status": "discontinued",
+      "prescriber": "Stephen Stamm",
+      "rxnorm": "849574",
+      "source": "synthea"
+    },
+    {
+      "generic": "sertraline",
+      "dose": "100 mg",
+      "brand": "Zoloft",
+      "frequency": "once daily",
+      "start_date": "2024-11-28",
+      "stop_date": null,
+      "status": "active",
+      "prescriber": "Hilary Schaefer",
+      "rxnorm": "312938",
+      "source": "synthea"
+    }
+  ]
+}

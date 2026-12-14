@@ -1,0 +1,71 @@
+{
+  "case_id": "case3_mixed",
+  "medications": [
+    {
+      "medication": "hydrochlorothiazide",
+      "dose": "25 mg",
+      "frequency": "once daily",
+      "start_date": "2016-08-18",
+      "prescriber": "Hilary Schaefer",
+      "status": "discontinued",
+      "pages": [
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "medication": "lisinopril",
+      "dose": "10 mg",
+      "frequency": "once daily",
+      "start_date": "2016-08-18",
+      "prescriber": "Hilary Schaefer",
+      "status": "active",
+      "pages": [
+        2,
+        3,
+        6
+      ]
+    },
+    {
+      "medication": "hydrochlorothiazide",
+      "dose": "50 mg",
+      "frequency": "once daily",
+      "start_date": "2017-02-16",
+      "prescriber": "Hilary Schaefer",
+      "status": "active",
+      "pages": [
+        2,
+        3,
+        5,
+        6
+      ]
+    },
+    {
+      "medication": "naproxen",
+      "dose": "220 mg",
+      "frequency": "twice daily as needed",
+      "start_date": "2018-07-31",
+      "prescriber": "Stephen Stamm",
+      "status": "discontinued",
+      "pages": [
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "medication": "sertraline",
+      "dose": "100 mg",
+      "frequency": "once daily",
+      "start_date": "2024-11-28",
+      "prescriber": "Hilary Schaefer",
+      "status": "active",
+      "pages": [
+        2,
+        4,
+        6
+      ]
+    }
+  ]
+}

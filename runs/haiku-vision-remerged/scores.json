@@ -1,0 +1,190 @@
+{
+  "mock": false,
+  "remerged_from": "haiku-vision",
+  "scores": {
+    "case1_typed": {
+      "rows": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "exact_row_match": 1.0,
+      "fields": {
+        "medication": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "dose": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "frequency": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "start_date": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "prescriber": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "pages": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "counts": {
+        "expected": 6,
+        "predicted": 6,
+        "tp": 6,
+        "exact": 6
+      }
+    },
+    "case2_scanned": {
+      "rows": {
+        "precision": 0.75,
+        "recall": 1.0,
+        "f1": 0.857
+      },
+      "exact_row_match": 0.667,
+      "fields": {
+        "medication": {
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.857
+        },
+        "dose": {
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.857
+        },
+        "frequency": {
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.857
+        },
+        "start_date": {
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.857
+        },
+        "prescriber": {
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.857
+        },
+        "pages": {
+          "precision": 0.5,
+          "recall": 0.667,
+          "f1": 0.571
+        }
+      },
+      "counts": {
+        "expected": 6,
+        "predicted": 8,
+        "tp": 6,
+        "exact": 4
+      }
+    },
+    "case3_mixed": {
+      "rows": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      "exact_row_match": 1.0,
+      "fields": {
+        "medication": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "dose": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "frequency": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "start_date": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "prescriber": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "pages": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "counts": {
+        "expected": 5,
+        "predicted": 5,
+        "tp": 5,
+        "exact": 5
+      }
+    },
+    "TOTAL": {
+      "rows": {
+        "precision": 0.895,
+        "recall": 1.0,
+        "f1": 0.944
+      },
+      "exact_row_match": 0.882,
+      "fields": {
+        "medication": {
+          "precision": 0.895,
+          "recall": 1.0,
+          "f1": 0.944
+        },
+        "dose": {
+          "precision": 0.895,
+          "recall": 1.0,
+          "f1": 0.944
+        },
+        "frequency": {
+          "precision": 0.895,
+          "recall": 1.0,
+          "f1": 0.944
+        },
+        "start_date": {
+          "precision": 0.895,
+          "recall": 1.0,
+          "f1": 0.944
+        },
+        "prescriber": {
+          "precision": 0.895,
+          "recall": 1.0,
+          "f1": 0.944
+        },
+        "pages": {
+          "precision": 0.789,
+          "recall": 0.882,
+          "f1": 0.833
+        }
+      },
+      "counts": {
+        "expected": 17,
+        "predicted": 19,
+        "tp": 17,
+        "exact": 15
+      }
+    }
+  }
+}

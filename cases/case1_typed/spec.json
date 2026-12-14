@@ -1,0 +1,84 @@
+{
+  "case_id": "case1_typed",
+  "kind": "typed",
+  "synthea_patient_id": "5394fc6a-ae3c-995d-6dd3-070b2c7bdba2",
+  "patient": {
+    "name": "Jaime Alba",
+    "dob": "1947-05-13",
+    "sex": "M"
+  },
+  "medications": [
+    {
+      "generic": "amlodipine",
+      "dose": "2.5 mg",
+      "brand": "Norvasc",
+      "frequency": "once daily",
+      "start_date": "2016-11-01",
+      "stop_date": "2017-03-01",
+      "status": "discontinued",
+      "prescriber": "Eddie Keeling",
+      "rxnorm": "308136",
+      "source": "injected-discontinued"
+    },
+    {
+      "generic": "simvastatin",
+      "dose": "10 mg",
+      "brand": "Zocor",
+      "frequency": "at bedtime",
+      "start_date": "2016-11-02",
+      "stop_date": null,
+      "status": "active",
+      "prescriber": "Lorette Hauck",
+      "rxnorm": "314231",
+      "source": "synthea"
+    },
+    {
+      "generic": "clopidogrel",
+      "dose": "75 mg",
+      "brand": "Plavix",
+      "frequency": "once daily",
+      "start_date": "2023-05-09",
+      "stop_date": null,
+      "status": "active",
+      "prescriber": "Brian Cummerata",
+      "rxnorm": "309362",
+      "source": "synthea"
+    },
+    {
+      "generic": "simvastatin",
+      "dose": "20 mg",
+      "brand": "Zocor",
+      "frequency": "at bedtime",
+      "start_date": "2023-05-09",
+      "stop_date": null,
+      "status": "active",
+      "prescriber": "Brian Cummerata",
+      "rxnorm": "312961",
+      "source": "synthea"
+    },
+    {
+      "generic": "metoprolol succinate ER",
+      "dose": "100 mg",
+      "brand": "Toprol XL",
+      "frequency": "once daily",
+      "start_date": "2023-05-09",
+      "stop_date": null,
+      "status": "active",
+      "prescriber": "Brian Cummerata",
+      "rxnorm": "866412",
+      "source": "synthea"
+    },
+    {
+      "generic": "nitroglycerin",
+      "dose": "0.4 mg",
+      "brand": "Nitrolingual",
+      "frequency": "as needed",
+      "start_date": "2023-05-09",
+      "stop_date": null,
+      "status": "active",
+      "prescriber": "Brian Cummerata",
+      "rxnorm": "705129",
+      "source": "synthea"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "medications": [
+    {
+      "medication": "lisinopril",
+      "dose": "10 mg",
+      "frequency": "once daily",
+      "start_date": "2016-08-18",
+      "prescriber": "Hilary Schaefer",
+      "status": "active",
+      "quote": "MOCK fixture derived from expected.json"
+    },
+    {
+      "medication": "hydrochlorothiazide",
+      "dose": "50 mg",
+      "frequency": "once daily",
+      "start_date": "2017-02-16",
+      "prescriber": "Hilary Schaefer",
+      "status": "active",
+      "quote": "MOCK fixture derived from expected.json"
+    },
+    {
+      "medication": "sertraline",
+      "dose": "100 mg",
+      "frequency": "once daily",
+      "start_date": "2024-11-28",
+      "prescriber": "Hilary Schaefer",
+      "status": "active",
+      "quote": "MOCK fixture derived from expected.json"
+    }
+  ]
+}

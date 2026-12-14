@@ -1,0 +1,40 @@
+{
+  "medications": [
+    {
+      "medication": "metformin er",
+      "dose": "500 mg",
+      "frequency": "once daily",
+      "start_date": "2016-04-04",
+      "prescriber": "Georgianne Howe",
+      "status": "discontinued",
+      "quote": "MOCK fixture derived from expected.json"
+    },
+    {
+      "medication": "metoprolol succinate er",
+      "dose": "100 mg",
+      "frequency": "once daily",
+      "start_date": "2016-04-11",
+      "prescriber": "Georgianne Howe",
+      "status": "active",
+      "quote": "MOCK fixture derived from expected.json"
+    },
+    {
+      "medication": "nitroglycerin",
+      "dose": "0.4 mg",
+      "frequency": "as needed",
+      "start_date": "2016-04-11",
+      "prescriber": "Georgianne Howe",
+      "status": "active",
+      "quote": "MOCK fixture derived from expected.json"
+    },
+    {
+      "medication": "metformin er",
+      "dose": "1000 mg",
+      "frequency": "once daily",
+      "start_date": "2016-10-03",
+      "prescriber": "Georgianne Howe",
+      "status": "active",
+      "quote": "MOCK fixture derived from expected.json"
+    }
+  ]
+}

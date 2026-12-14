@@ -1,0 +1,10 @@
+medication,dose,frequency,start_date,prescriber,status,pages
+metformin er,500 mg,once daily,2016-04-04,Georgianne Howe,discontinued,3 5
+metformin extended-release,500 mg,twice daily,2016-04-04,Georgianne Howe,discontinued,2
+clopidogrel,75 mg,once daily,2016-04-11,Georgianne Howe,active,2 3 6
+metoprolol succinate er,100 mg,twice daily,2016-04-11,Georgianne Howe,active,2
+metoprolol succinate er,100 mg,once daily,2016-04-11,Georgianne Howe,active,4 5 6
+nitroglycerin,0.4 mg,as needed,2016-04-11,Georgianne Howe,active,2 6
+simvastatin,20 mg,at bedtime,2016-04-11,Georgianne Howe,active,2 3 5 6
+metformin er,1000 mg,once daily,2016-10-03,Georgianne Howe,active,5 6
+metformin extended-release,1000 mg,twice daily,2016-10-03,Georgianne Howe,active,2

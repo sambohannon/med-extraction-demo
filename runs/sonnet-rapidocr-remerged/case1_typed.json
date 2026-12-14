@@ -1,0 +1,197 @@
+{
+  "case_id": "case1_typed",
+  "mock": false,
+  "model": "claude-sonnet-5-5",
+  "ocr": "rapidocr",
+  "medications": [
+    {
+      "medication": "amlodipine",
+      "dose": "2.5 mg",
+      "frequency": "once daily",
+      "start_date": "2016-11-01",
+      "prescriber": "Eddie Keeling",
+      "status": "discontinued",
+      "pages": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "amlodipine 2.5 mg once daily 2016-11-01 Eddie Keeling discontinued"
+        },
+        {
+          "page": 3,
+          "quote": "Dr. Keeling started amlodipine 2.5 mg once daily."
+        },
+        {
+          "page": 4,
+          "quote": "amlodipine 2.5 mg was discontinued by Dr. Keeling"
+        },
+        {
+          "page": 5,
+          "quote": "amlodipine 2.5 mg"
+        }
+      ]
+    },
+    {
+      "medication": "simvastatin",
+      "dose": "10 mg",
+      "frequency": "at bedtime",
+      "start_date": "2016-11-02",
+      "prescriber": "Lorette Hauck",
+      "status": "discontinued",
+      "pages": [
+        2,
+        3,
+        4
+      ],
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "simvastatin 10 mg at bedtime 2016-11-02 Lorette Hauck discontinued"
+        },
+        {
+          "page": 3,
+          "quote": "Dr. Hauck started simvastatin 10 mg at bedtime."
+        },
+        {
+          "page": 4,
+          "quote": "increased simvastatin from 10 mg to 20 mg, at bedtime"
+        }
+      ]
+    },
+    {
+      "medication": "clopidogrel",
+      "dose": "75 mg",
+      "frequency": "once daily",
+      "start_date": "2023-05-09",
+      "prescriber": "Brian Cummerata",
+      "status": "active",
+      "pages": [
+        2,
+        3,
+        5,
+        6
+      ],
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "clopidogrel 75 mg once daily 2023-05-09 Brian Cummerata active"
+        },
+        {
+          "page": 3,
+          "quote": "Dr. Cummerata started clopidogrel 75 mg once daily."
+        },
+        {
+          "page": 5,
+          "quote": "clopidogrel 75 mg"
+        },
+        {
+          "page": 6,
+          "quote": "clopidogrel 75 mg once daily"
+        }
+      ]
+    },
+    {
+      "medication": "metoprolol succinate er",
+      "dose": "100 mg",
+      "frequency": "once daily",
+      "start_date": "2023-05-09",
+      "prescriber": "Brian Cummerata",
+      "status": "active",
+      "pages": [
+        2,
+        4,
+        6
+      ],
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "metoprolol succinate ER 100 mg once daily 2023-05-09 Brian Cummerata active"
+        },
+        {
+          "page": 4,
+          "quote": "started metoprolol succinate ER 100 mg once daily"
+        },
+        {
+          "page": 6,
+          "quote": "metoprolol succinate ER 100 mg once daily"
+        }
+      ]
+    },
+    {
+      "medication": "nitroglycerin",
+      "dose": "0.4 mg",
+      "frequency": "as needed",
+      "start_date": "2023-05-09",
+      "prescriber": "Brian Cummerata",
+      "status": "active",
+      "pages": [
+        2,
+        4,
+        5,
+        6
+      ],
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "nitroglycerin 0.4 mg as needed 2023-05-09 Brian Cummerata active"
+        },
+        {
+          "page": 4,
+          "quote": "started nitroglycerin 0.4 mg as needed"
+        },
+        {
+          "page": 5,
+          "quote": "nitroglycerin 0.4 mg"
+        },
+        {
+          "page": 6,
+          "quote": "nitroglycerin 0.4 mg as needed"
+        }
+      ]
+    },
+    {
+      "medication": "simvastatin",
+      "dose": "20 mg",
+      "frequency": "at bedtime",
+      "start_date": "2023-05-09",
+      "prescriber": "Brian Cummerata",
+      "status": "active",
+      "pages": [
+        2,
+        4,
+        5,
+        6
+      ],
+      "evidence": [
+        {
+          "page": 2,
+          "quote": "simvastatin 20 mg at bedtime 2023-05-09 Brian Cummerata active"
+        },
+        {
+          "page": 4,
+          "quote": "increased simvastatin from 10 mg to 20 mg, at bedtime"
+        },
+        {
+          "page": 5,
+          "quote": "simvastatin 20 mg"
+        },
+        {
+          "page": 6,
+          "quote": "simvastatin 20 mg at bedtime"
+        }
+      ]
+    }
+  ],
+  "usage": {
+    "calls": 6,
+    "input_tokens": 20631,
+    "output_tokens": 2618,
+    "reported_usd": 0.0414424
+  },
+  "usd": 0.0414424
+}

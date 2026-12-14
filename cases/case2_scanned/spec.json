@@ -1,0 +1,84 @@
+{
+  "case_id": "case2_scanned",
+  "kind": "scanned",
+  "synthea_patient_id": "38bd8cff-d8ad-20f6-5fdd-24cce10987bf",
+  "patient": {
+    "name": "Luis Dickinson",
+    "dob": "1943-11-29",
+    "sex": "M"
+  },
+  "medications": [
+    {
+      "generic": "metformin ER",
+      "dose": "500 mg",
+      "brand": "Glucophage XR",
+      "frequency": "once daily",
+      "start_date": "2016-04-04",
+      "stop_date": "2016-10-02",
+      "status": "discontinued",
+      "prescriber": "Georgianne Howe",
+      "rxnorm": "860975",
+      "source": "synthea"
+    },
+    {
+      "generic": "clopidogrel",
+      "dose": "75 mg",
+      "brand": "Plavix",
+      "frequency": "once daily",
+      "start_date": "2016-04-11",
+      "stop_date": null,
+      "status": "active",
+      "prescriber": "Georgianne Howe",
+      "rxnorm": "309362",
+      "source": "synthea"
+    },
+    {
+      "generic": "simvastatin",
+      "dose": "20 mg",
+      "brand": "Zocor",
+      "frequency": "at bedtime",
+      "start_date": "2016-04-11",
+      "stop_date": null,
+      "status": "active",
+      "prescriber": "Georgianne Howe",
+      "rxnorm": "312961",
+      "source": "synthea"
+    },
+    {
+      "generic": "metoprolol succinate ER",
+      "dose": "100 mg",
+      "brand": "Toprol XL",
+      "frequency": "once daily",
+      "start_date": "2016-04-11",
+      "stop_date": null,
+      "status": "active",
+      "prescriber": "Georgianne Howe",
+      "rxnorm": "866412",
+      "source": "synthea"
+    },
+    {
+      "generic": "nitroglycerin",
+      "dose": "0.4 mg",
+      "brand": "Nitrolingual",
+      "frequency": "as needed",
+      "start_date": "2016-04-11",
+      "stop_date": null,
+      "status": "active",
+      "prescriber": "Georgianne Howe",
+      "rxnorm": "705129",
+      "source": "synthea"
+    },
+    {
+      "generic": "metformin ER",
+      "dose": "1000 mg",
+      "brand": "Glucophage XR",
+      "frequency": "once daily",
+      "start_date": "2016-10-03",
+      "stop_date": null,
+      "status": "active",
+      "prescriber": "Georgianne Howe",
+      "rxnorm": "860975",
+      "source": "injected-dose-change"
+    }
+  ]
+}

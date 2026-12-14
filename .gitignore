@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+output/
+data/synthea/output/
+data/synthea/*.jar
+web/node_modules/
+.env
+uploads/
+showcase.html
+runs/redteam/*.log
+runs/redteam/smoke.json

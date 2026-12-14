@@ -1,0 +1,32 @@
+{
+  "case1_typed": {
+    "mock": false,
+    "model": "claude-sonnet-5-5",
+    "ocr": "vision",
+    "usd": 0.070408,
+    "calls": 6,
+    "input_tokens": 20631,
+    "output_tokens": 2639,
+    "reported_usd": 0.070408
+  },
+  "case2_scanned": {
+    "mock": false,
+    "model": "claude-sonnet-5-5",
+    "ocr": "vision",
+    "usd": 0.150369,
+    "calls": 6,
+    "input_tokens": 57963,
+    "output_tokens": 3022,
+    "reported_usd": 0.1503691
+  },
+  "case3_mixed": {
+    "mock": false,
+    "model": "claude-sonnet-5-5",
+    "ocr": "vision",
+    "usd": 0.068662,
+    "calls": 6,
+    "input_tokens": 33565,
+    "output_tokens": 2543,
+    "reported_usd": 0.0686624
+  }
+}

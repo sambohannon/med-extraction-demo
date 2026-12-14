@@ -1,0 +1,31 @@
+{
+  "medications": [
+    {
+      "medication": "metformin er",
+      "dose": "500 mg",
+      "frequency": "once daily",
+      "start_date": "2016-04-04",
+      "prescriber": "Georgianne Howe",
+      "status": "discontinued",
+      "quote": "MOCK fixture derived from expected.json"
+    },
+    {
+      "medication": "clopidogrel",
+      "dose": "75 mg",
+      "frequency": "once daily",
+      "start_date": "2016-04-11",
+      "prescriber": "Georgianne Howe",
+      "status": "active",
+      "quote": "MOCK fixture derived from expected.json"
+    },
+    {
+      "medication": "simvastatin",
+      "dose": "20 mg",
+      "frequency": "at bedtime",
+      "start_date": "2016-04-11",
+      "prescriber": "Georgianne Howe",
+      "status": "active",
+      "quote": "MOCK fixture derived from expected.json"
+    }
+  ]
+}

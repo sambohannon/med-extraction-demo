@@ -1,0 +1,31 @@
+{
+  "medications": [
+    {
+      "medication": "hydrochlorothiazide",
+      "dose": "25 mg",
+      "frequency": "once daily",
+      "start_date": "2016-08-18",
+      "prescriber": "Hilary Schaefer",
+      "status": "discontinued",
+      "quote": "MOCK fixture derived from expected.json"
+    },
+    {
+      "medication": "hydrochlorothiazide",
+      "dose": "50 mg",
+      "frequency": "once daily",
+      "start_date": "2017-02-16",
+      "prescriber": "Hilary Schaefer",
+      "status": "active",
+      "quote": "MOCK fixture derived from expected.json"
+    },
+    {
+      "medication": "naproxen",
+      "dose": "220 mg",
+      "frequency": "twice daily as needed",
+      "start_date": "2018-07-31",
+      "prescriber": "Stephen Stamm",
+      "status": "discontinued",
+      "quote": "MOCK fixture derived from expected.json"
+    }
+  ]
+}

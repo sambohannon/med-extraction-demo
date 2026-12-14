@@ -1,0 +1,40 @@
+{
+  "medications": [
+    {
+      "medication": "clopidogrel",
+      "dose": "75 mg",
+      "frequency": "once daily",
+      "start_date": "2023-05-09",
+      "prescriber": "Brian Cummerata",
+      "status": "active",
+      "quote": "MOCK fixture derived from expected.json"
+    },
+    {
+      "medication": "simvastatin",
+      "dose": "20 mg",
+      "frequency": "at bedtime",
+      "start_date": "2023-05-09",
+      "prescriber": "Brian Cummerata",
+      "status": "active",
+      "quote": "MOCK fixture derived from expected.json"
+    },
+    {
+      "medication": "metoprolol succinate er",
+      "dose": "100 mg",
+      "frequency": "once daily",
+      "start_date": "2023-05-09",
+      "prescriber": "Brian Cummerata",
+      "status": "active",
+      "quote": "MOCK fixture derived from expected.json"
+    },
+    {
+      "medication": "nitroglycerin",
+      "dose": "0.4 mg",
+      "frequency": "as needed",
+      "start_date": "2023-05-09",
+      "prescriber": "Brian Cummerata",
+      "status": "active",
+      "quote": "MOCK fixture derived from expected.json"
+    }
+  ]
+}
